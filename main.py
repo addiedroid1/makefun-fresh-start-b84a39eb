@@ -2,7 +2,7 @@ import os
 
 # Advice for a fresh start, one sentence.
 LINE = (
-    "Keep the first day embarrassingly small: shower, sunlight, "
+    "Keep today embarrassingly small: shower, sunlight, "
     "one errand — momentum loves a finish line it can reach."
 )
 
